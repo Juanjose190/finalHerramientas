@@ -8,7 +8,7 @@ Este proyecto contiene una interfaz gráfica desarrollada en **Python 3.12** usa
 
 ---
 
-## 📁 Estructura del proyecto
+## Estructura del proyecto
 
 ```
 carpeta-principal/
@@ -34,7 +34,7 @@ python3.12 --version
 
 ---
 
-## ▶️ Cómo ejecutar el programa
+## Cómo ejecutar el programa
 
 1. Abre la Terminal de Visual Studio Code.
 2. Ingrese a la carpeta `ejercicios` donde está el archivo:
